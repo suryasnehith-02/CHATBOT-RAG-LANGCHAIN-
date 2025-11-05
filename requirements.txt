@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain_community
+torch
+transformers
+sentence-transformers
+faiss-cpu
+InstructorEmbedding
+transformers
+torch
+sentencepiece
+accelerate
